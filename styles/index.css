@@ -1,0 +1,9 @@
+/* Hide the slide-jump ("goto") dialog while it is inactive.
+ * With many slides the dialog's list grows tall enough that its retracted
+ * off-screen position (`-top-20`, only -80px) still hangs into view. Fully
+ * hide it until it is actually opened (opening removes the `-top-20` class). */
+#slidev-goto-dialog.-top-20 {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
